@@ -1,0 +1,14 @@
+# Built binaries and release artifacts
+gta-sa-downgrader
+gta-sa-downgrader.exe
+dist/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Test and temporary output
+*.test
+coverage.out
+tmp/
+test-output/
