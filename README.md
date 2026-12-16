@@ -4,6 +4,10 @@ Cross-platform CLI tool (Windows, macOS, Linux) that downgrades Grand Theft Auto
 
 No game files or patches are hosted in this repository. On first run, the tool downloads and SHA-256-verifies `JPD_WithPatches.zip` (`2.3.0.1`) directly from [Zalexanninev15/Jetpack-Downgrader](https://github.com/Zalexanninev15/Jetpack-Downgrader/releases/tag/2.3.0.1) into the local user cache, or reads a local archive or extracted folder passed via `--patches`.
 
+## Download
+
+Prebuilt static binaries for Windows (`x64`), macOS (`arm64` / `x64`), and Linux (`x64` / `arm64`) are published on [GitHub Releases](https://github.com/haritos90/gta-sa-multiplatform-downgrader/releases) alongside `SHA256SUMS`. On macOS, clear the download quarantine attribute if needed (`xattr -d com.apple.quarantine ./gta-sa-downgrader`).
+
 ## Build
 
 Requires Go `>= 1.22` with zero external dependencies:
