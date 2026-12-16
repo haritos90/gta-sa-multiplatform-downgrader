@@ -4,6 +4,13 @@ Cross-platform CLI tool (Windows, macOS, Linux) that downgrades Grand Theft Auto
 
 No game files or patches are hosted in this repository. On first run, the tool downloads and SHA-256-verifies `JPD_WithPatches.zip` (`2.3.0.1`) directly from [Zalexanninev15/Jetpack-Downgrader](https://github.com/Zalexanninev15/Jetpack-Downgrader/releases/tag/2.3.0.1) into the local user cache, or reads a local archive or extracted folder passed via `--patches`.
 
+## What gets downgraded (including music)
+
+Everything is restored in one pass with no separate audio step. For Rockstar Games Launcher and Steam installs, the tool automatically patches and verifies all 15 changed PC 1.0 data files (plus `gta_sa.exe` unless `--3ds` is passed):
+
+- **Radio music and audio (10 files):** `audio/CONFIG/TrakLkup.dat`, `audio/streams/BEATS`, `audio/streams/CUTSCENE`, and the 7 cut radio station streams (`CH`, `CR`, `DS`, `MH`, `MR`, `RE`, `RG`), restoring all removed 1.0 tracks automatically.
+- **Scripts, models, and animations (5 files):** `anim/anim.img`, `data/script/main.scm`, `data/script/script.img`, `models/gta_int.img`, and `models/gta3.img`.
+
 ## Download
 
 Prebuilt static binaries for Windows (`x64`), macOS (`arm64` / `x64`), and Linux (`x64` / `arm64`) are published on [GitHub Releases](https://github.com/haritos90/gta-sa-multiplatform-downgrader/releases) alongside `SHA256SUMS`. On macOS, clear the download quarantine attribute if needed (`xattr -d com.apple.quarantine ./gta-sa-downgrader`).
